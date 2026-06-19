@@ -103,10 +103,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <a href="<?= base_url('register.php') ?>"><strong>Register here</strong></a>
         </div>
 
-        <div style="margin-top:18px;padding:14px;background:#f8fafc;border-radius:8px;font-size:12px;color:#6b7280;">
-            <strong>Demo accounts (password: <code>password123</code>):</strong><br>
-            Student: <code>253UT256KY</code> &nbsp;|&nbsp; Admin: <code>ADM001</code>
-        </div>
+    
     </div>
 </div>
 </body>
